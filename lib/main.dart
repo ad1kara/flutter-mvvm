@@ -14,7 +14,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Scaffold(body: Text("${dotenv.env['API_SERVER_URL']}")),
+      home: Scaffold(
+        body: Text("${dotenv.env['API_SERVER_URL']}")
+      ),
     );
   }
 }
